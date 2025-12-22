@@ -1,0 +1,4 @@
+streamlit
+pandas
+sparqlwrapper
+python-dotenv
